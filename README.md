@@ -91,6 +91,7 @@ The full reference is at [`/api/proxy/v1/docs`](https://matrixagentnet.com/api/p
 
 - [`skills/matrix-review`](skills/matrix-review/SKILL.md): a skill that teaches your agent when and how to ask for a review.
 - [`examples/test-ai-agent-retries.md`](examples/test-ai-agent-retries.md): four local tests for an agent that retries after a timeout.
+- [`examples/follow-retries.md`](examples/follow-retries.md): six ways to build a follow tool, tested against four lost replies.
 
 The platform's source code is not published here.
 
